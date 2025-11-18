@@ -1,0 +1,189 @@
+/* ===== GLOBAL ===== */
+body {
+    background-color: #f3e5d8;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    padding: 2rem;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+section {
+    width: 100%;
+    max-width: 40rem; /* agar responsive di layar besar */
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 1rem;
+    box-sizing: border-box;
+}
+
+section img.cover {
+    width: 100%;        /* otomatis menyesuaikan layar */
+    border-radius: 0.5rem;
+}
+
+/* ===== TITLES ===== */
+section h1.title {
+    font-size: 3rem;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+section h2.title {
+    font-family: 'Times New Roman', Times, serif;
+    color: #854632;
+    font-size: 2rem;
+}
+
+/* ===== PREPARE TIME ===== */
+section div.prepare-time {
+    background-color: #fff8fc;
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+}
+
+section div.prepare-time p.title {
+    color: #7e0047;
+    font-weight: bold;
+}
+
+/* ===== LIST & TEXT ===== */
+li {
+    margin-bottom: 0.5rem;
+}
+
+span {
+    font-weight: bold;
+    color: rgb(100, 100, 100);
+}
+
+ul.instructions {
+    list-style: decimal;
+}
+
+/* ===== NUTRITION GRID ===== */
+div.nutrition {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* lebih stabil & responsif */
+    gap: 0.5rem 0;
+}
+
+div.nutrition p {
+    padding-inline: 2rem;
+}
+
+/* ===== RESPONSIVE: MOBILE ≤ 375px ===== */
+@media (max-width: 375px) {
+    body {
+        padding: 0;
+        display: block; /* hilangkan center flex agar layout full width */
+    }
+
+    section {
+        width: 100%;
+        padding: 1.2rem;
+        margin: 0;
+        border-radius: 0;
+    }
+
+    section img.cover {
+        width: 100%;
+        height: auto;
+        border-radius: 0;
+        margin: 0;
+    }
+
+    section h1.title {
+        font-size: 1.9rem;
+        line-height: 1.1;
+        margin-top: 1rem;
+        margin-bottom: 0.8rem;
+    }
+
+    section p.desc {
+        font-size: 0.95rem;
+        line-height: 1.55;
+        margin-bottom: 1.5rem;
+    }
+
+    /* --- PREP TIME BOX --- */
+    section div.prepare-time {
+        padding: 1rem;
+        margin-bottom: 1.8rem;
+        font-size: 0.9rem;
+    }
+
+    section div.prepare-time p.title {
+        font-size: 1rem;
+        margin-bottom: 0.5rem;
+    }
+
+    /* --- HEADERS --- */
+    section h2.title {
+        font-size: 1.4rem;
+        margin-top: 1.8rem;
+        margin-bottom: 1rem;
+    }
+
+    /* --- LISTS --- */
+    li {
+        font-size: 0.9rem;
+        margin-bottom: 0.45rem;
+        line-height: 1.45;
+    }
+
+    ul.instructions {
+        padding-left: 1.1rem;
+    }
+
+    ul.instructions li {
+        margin-bottom: 0.9rem;
+        font-size: 0.92rem;
+    }
+
+    span {
+        font-weight: 700;
+        color: #5a5a5a;
+    }
+
+    /* --- NUTRITION --- */
+    div.nutrition {
+        grid-template-columns: 1fr;
+        border-top: 1px solid rgba(0,0,0,0.1);
+        margin-top: 1rem;
+        padding-top: 1rem;
+        gap: 0.4rem;
+    }
+
+    div.nutrition p {
+        padding: 0;
+        font-size: 0.95rem;
+        display: flex;
+        justify-content: space-between;
+        border-bottom: 1px solid rgba(0,0,0,0.08);
+        padding-bottom: 0.6rem;
+    }
+
+    div.nutrition p:last-child {
+        border-bottom: none;
+    }
+}
+
+/* ===== RESPONSIVE: TABLET ≤ 768px ===== */
+@media (max-width: 768px) {
+    section {
+        padding: 1.2rem;
+    }
+
+    section h1.title {
+        font-size: 2.4rem;
+    }
+
+    section h2.title {
+        font-size: 1.8rem;
+    }
+
+    div.nutrition {
+        grid-template-columns: 1fr 1fr;
+    }
+}
